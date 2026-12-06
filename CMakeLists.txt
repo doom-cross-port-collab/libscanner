@@ -9,6 +9,7 @@ add_library(scanner STATIC)
 target_sources(scanner
   PRIVATE
     src/scanner.cpp
+    src/parse_udmf.cpp
   PUBLIC FILE_SET HEADERS BASE_DIRS
     include
 )

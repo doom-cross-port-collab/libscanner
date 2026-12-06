@@ -31,8 +31,8 @@
 #include <string.h>
 #include <vector>
 
-#include "scanner.h"
-#include "parse_udmf.h"
+#include "scanner/scanner.h"
+#include "scanner_parser/parse_udmf.h"
 
 // MACROS ------------------------------------------------------------------
 
