@@ -1,5 +1,5 @@
-# Created by https://www.toptal.com/developers/gitignore/api/c,c++
-# Edit at https://www.toptal.com/developers/gitignore?templates=c,c++
+# Created by https://www.toptal.com/developers/gitignore/api/c,c++,cmake,ninja
+# Edit at https://www.toptal.com/developers/gitignore?templates=c,c++,cmake,ninja
 
 ### C ###
 # Prerequisites
@@ -74,4 +74,29 @@ dkms.conf
 
 # Executables
 
-# End of https://www.toptal.com/developers/gitignore/api/c,c++
+### CMake ###
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles
+CMakeScripts
+Testing
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps
+
+### CMake Patch ###
+CMakeUserPresets.json
+
+# External projects
+*-prefix/
+
+### Ninja ###
+.ninja_deps
+.ninja_log
+
+# End of https://www.toptal.com/developers/gitignore/api/c,c++,cmake,ninja
+
+build/
