@@ -66,8 +66,6 @@ static const char* const TokenNames[TK_NumSpecialTokens] =
 	"Assign Bitwise Or",
 	"Assign Exclusive Or",
 	"Ellipsis",
-	"Annotation Start",
-	"Annotation End",
 };
 
 Scanner::Scanner(const char* data, size_t length) : line(1), lineStart(0), logicalPosition(0), scanPos(0), needNext(true)
@@ -185,13 +183,9 @@ void Scanner::CheckForWhitespace()
 				case '/':
 					comment = 1;
 					break;
-				/*case '*':
-				{
-					char next2 = scanPos+2 < length ? data[scanPos+2] : 0;
-					if(next2 != ' ')
+				case '*':
 						comment = 2;
 					break;
-				}*/
 				default:
 					return;
 			}
@@ -399,10 +393,6 @@ bool Scanner::GetNextToken(bool expandState)
 				nextState.token = TK_ScopeResolution;
 			else if(cur == '+' && next == '+')
 				nextState.token = TK_Increment;
-			else if(cur == '/' && next == '*')
-				nextState.token = TK_AnnotateStart;
-			else if(cur == '*' && next == '/')
-				nextState.token = TK_AnnotateEnd;
 			else if(cur == '-')
 			{
 				if(next == '-')

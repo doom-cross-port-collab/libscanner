@@ -62,8 +62,6 @@ enum
 	TK_OrEq,			// |=
 	TK_XorEq,			// ^=
 	TK_Ellipsis,		// ...
-	TK_AnnotateStart,	// Block comment start
-	TK_AnnotateEnd,		// Block comment end
 
 	TK_NumSpecialTokens,
 
