@@ -185,13 +185,9 @@ void Scanner::CheckForWhitespace()
 				case '/':
 					comment = 1;
 					break;
-				/*case '*':
-				{
-					char next2 = scanPos+2 < length ? data[scanPos+2] : 0;
-					if(next2 != ' ')
+				case '*':
 						comment = 2;
 					break;
-				}*/
 				default:
 					return;
 			}
